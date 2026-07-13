@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>About — The Neurotic Nerve</title>
-<meta name="description" content="About the person behind The Neurotic Nerve, and how to reach out.">
+<meta name="description" content="Who writes The Neurotic Nerve, and why.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="css/style.css">
@@ -23,68 +23,22 @@
     </ul>
   </nav>
 
-  <main class="about-grid">
-
-    <div>
-      <svg class="about-avatar" viewBox="0 0 84 84" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A small pink and blue neuron icon">
-        <circle cx="42" cy="42" r="14" fill="#ff6fae" opacity="0.9"/>
-        <circle cx="42" cy="42" r="14" fill="none" stroke="#52b8ff" stroke-width="1.5" stroke-dasharray="2 5" transform="rotate(20 42 42)"/>
-        <path d="M42,28 L30,10 M42,28 L20,26 M42,28 L26,42" stroke="#ff6fae" stroke-width="1.5" fill="none" opacity="0.7"/>
-        <path d="M56,42 L74,36 M56,42 L72,52 M56,42 L60,68" stroke="#52b8ff" stroke-width="1.5" fill="none" opacity="0.7"/>
-      </svg>
-
-      <h1>About me</h1>
-      <p class="lede">
-        Hi, I'm [your name] — a chronically curious person who keeps a running list of the strangest,
-        most useful things I learn about the brain, the mind, and the rest of the nervous system.
-      </p>
-      <p>
-        I'm not a neuroscientist by trade — I just fell into the habit of reading a paper or a case study,
-        getting quietly obsessed, and wanting to explain it to someone. This site is that habit, tidied up.
-        Every post here is short on purpose: the kind of thing I wish someone had sent me in one message
-        instead of forty. Expect psychology, neuroscience, and the odd medical fact that made me put my
-        phone down and stare at the wall for a minute.
-      </p>
-      <p>
-        When I'm not reading about synapses, I'm probably [add a line about your actual interests, work,
-        or how you got into this — a sentence or two is plenty].
-      </p>
-
-      <div class="edit-note">
-        <strong>Note to self (delete before publishing):</strong> replace the bracketed text above with your
-        real name and a couple of true sentences about you. Two short paragraphs is enough — this page's
-        job is to make a reader trust you, not to be a full resume.
-      </div>
+  <header class="hero hero--compact">
+    <p class="hero-eyebrow"><span class="pulse-dot" aria-hidden="true"></span>the person behind the nerve</p>
+    <h1 class="hero-title hero-title--small">About</h1>
+    <p class="hero-tagline">
+      I read too many papers, ask my doctor friends too many questions, and write down whatever
+      makes me go "wait, that's actually how that works?" This is that notebook, made public.
+      No credentials to hide behind — just citations, and the occasional correction when I get it wrong.
+    </p>
+    <div class="hero-cta">
+      <a class="btn primary" href="blog/index.html">Read the blog →</a>
+      <a class="btn" href="mailto:hello@example.com">Say hello</a>
     </div>
-
-    <div class="contact-block">
-      <h2>Reach out to me</h2>
-      <p>Found a mistake, have a paper I should read, or just want to say hi? I read everything that lands here.</p>
-
-      <div class="email-row">
-        <span class="email-pill"><span class="node" aria-hidden="true"></span>hello@yourdomain.com</span>
-        <button class="copy-btn" type="button" data-copy-email="hello@yourdomain.com">copy email</button>
-      </div>
-      <p class="form-note" style="margin-bottom:1.4rem;">Replace <code>hello@yourdomain.com</code> in three spots in this file (the pill, the copy button, and the form's <code>data-to</code>) with your real address.</p>
-
-      <form id="reach-out-form" class="message-form" data-to="hello@yourdomain.com">
-        <div>
-          <label for="name">Your name</label>
-          <input id="name" name="name" type="text" autocomplete="name" placeholder="Ada">
-        </div>
-        <div>
-          <label for="message">Message</label>
-          <textarea id="message" name="message" placeholder="Loved the vagus nerve post — here's a paper you might like…" required></textarea>
-        </div>
-        <button class="btn primary" type="submit" style="justify-self:start;">Send message →</button>
-        <p class="form-note">Opens your email app with this pre-filled — nothing is sent from this page directly.</p>
-      </form>
-    </div>
-
-  </main>
+  </header>
 
   <footer class="site-footer">
-    <p>Built with dendrites and dark mode · <a href="index.html">back home</a> · © 2026 The Neurotic Nerve</p>
+    <p>Built with dendrites and dark mode · <a href="about.html">say hello</a> · © 2026 The Neurotic Nerve</p>
   </footer>
 
 </div>

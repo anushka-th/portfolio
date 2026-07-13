@@ -1,2 +1,5 @@
-# portfolio
-I am a medical student, currently figuring out my career path and interests. And between all that chaos, this is the space where I share my learnings with everyone.
+# The Neurotic Nerve
+
+A tiny static blog. The homepage and blog list never need editing — they read
+directly from the `blogs/` folder in this repo via the GitHub API, at page load.
+
