@@ -1,93 +1,83 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>The Neurotic Nerve — mini essays on brain, mind & body</title>
-<meta name="description" content="Mini blogs on things I learn about psychology, the brain, and medical facts — short, honest, occasionally alarming.">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Neurotic Nerve</title>
+<meta name="description" content="A log of learning more about niche topics by making simpler observations. NumPy -> PyTorch -> CUDA -> Triton -> JAX/Pallas, through image and audio case studies.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="css/style.css">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<canvas id="neuron-field" aria-hidden="true"></canvas>
+<div class="topbar">
+  <div class="wrap">
+    <a class="brand" href="#top"><span class="dot"></span>kernel journal</a>
+    <nav class="topnav">
+      <a href="#map">About Me</a>
+      <a href="#reading">Read</a>
+      <!-- <a href="#about">About</a> -->
+    </nav>
+  </div>
+</div>
 
-<div class="page-shell">
+<main id="top">
+  <section class="hero wrap">
+    <h1 class="title">The Neurotic Nerve</h1>
+    <p class="tagline">
+      A collection of my learnings.
+    </p>
+  </section>
 
-  <nav class="site-nav" aria-label="Primary">
-    <a class="brand" href="index.html"><span class="brand-node" aria-hidden="true"></span>The Neurotic Nerve</a>
-    <ul class="nav-links">
-      <li><a href="about.html">About me</a></li>
-      <li><a href="blog/index.html">Read</a></li>
-    </ul>
-  </nav>
-
-  <header class="hero">
-    <p class="hero-eyebrow"><span class="pulse-dot" aria-hidden="true"></span>field notes on the nervous system</p>
-
-    <h1 class="hero-title">The Neurotic Nerve</h1>
-
-    <svg class="title-underline" viewBox="0 0 420 60" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A pink neuron sending a signal along its axon to a blue neuron">
-      <defs>
-        <linearGradient id="axon-gradient" x1="0" y1="0" x2="1" y2="0">
-          <stop offset="0" stop-color="#ff6fae"/>
-          <stop offset="1" stop-color="#52b8ff"/>
-        </linearGradient>
-      </defs>
-      <path class="dendrite" d="M40,30 L22,14 M40,30 L18,30 M40,30 L22,46"/>
-      <path class="axon-path" d="M55,30 C120,8 150,52 210,30 C270,8 300,52 365,30"/>
-      <path class="signal" pathLength="1000" d="M55,30 C120,8 150,52 210,30 C270,8 300,52 365,30"/>
-      <path class="terminal" d="M380,30 L398,16 M380,30 L402,30 M380,30 L398,44"/>
-      <circle class="soma soma-pink" cx="40" cy="30" r="8"/>
-      <circle class="soma soma-blue" cx="380" cy="30" r="8"/>
-    </svg>
-
-    <p class="hero-tagline">
-      Mini essays on the odd, elegant, and occasionally alarming things I learn about the brain, the mind,
-      and the body that carries them around. Short enough to read on one cup of coffee.
+  <section class="section wrap" id="map">
+    <div class="section-head">
+      <span class="section-index">§01</span>
+      <h2 class="section-title" style="margin-right:auto">The map</h2>
+    </div>
+    <p class="section-note">
+      <button class="link-btn" id="v2-note-toggle" type="button">Know what's coming next -></button>
     </p>
 
-    <div class="hero-cta">
-      <a class="btn primary" href="blog/index.html">Read the blog →</a>
-      <a class="btn" href="about.html">About me</a>
-    </div>
-  </header>
-
-  <section class="section" aria-labelledby="recent-heading">
-    <div class="section-head">
-      <h2 class="section-title" id="recent-heading">Recent firings</h2>
-      <a class="section-link" href="blog/index.html">see all posts →</a>
+    <div class="map-scroller">
+      <svg class="map-svg" id="map-svg" viewBox="0 0 1000 380" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Map of the 16-week roadmap, laid out as a trail through four regions"></svg>
     </div>
 
-    <div class="post-grid" id="recent-posts-grid" data-post-grid>
-
-      <article class="post-card">
-        <p class="post-meta"><span>Jul 2026</span><span class="tag">#memory</span><span>4 min</span></p>
-        <h3>Why your brain lies to you about memory</h3>
-        <p>Every time you remember something, you quietly rewrite it a little. Here's why "eyewitness certainty" is not the same thing as "eyewitness accuracy."</p>
-        <a class="post-read" href="blog/post.html?slug=why-your-brain-lies-about-memory">Read the note →</a>
-      </article>
-
-      <article class="post-card">
-        <p class="post-meta"><span>Jul 2026</span><span class="tag">#nervous-system</span><span>5 min</span></p>
-        <h3>The vagus nerve isn't just one nerve</h3>
-        <p>It's the body's longest wandering cable — and the reason a cold splash of water can slow your heart down in seconds.</p>
-        <a class="post-read" href="blog/post.html?slug=the-many-lives-of-the-vagus-nerve">Read the note →</a>
-      </article>
-
+    <div class="panel" id="panel">
+      <div class="panel-empty">Click a marker on the map to open its clue here.</div>
     </div>
   </section>
 
-  <footer class="site-footer">
-    <p>Built with dendrites and dark mode · <a href="about.html">say hello</a> · © 2026 The Neurotic Nerve</p>
-  </footer>
+  <section class="section wrap" id="reading">
+    <div class="section-head">
+      <span class="section-index">§02</span>
+      <h2 class="section-title">Note</h2>
+    </div>
+    <div class="callout" style="margin-bottom:0;">
+      <p><strong>something</p>
+    </div>
+  </section>
 
-</div>
+  <section class="section wrap" id="about">
+    <div class="section-head">
+      <span class="section-index">§03</span>
+      <h2 class="section-title">Why this exists</h2>
+    </div>
+    <p class="section-note" style="max-width:680px;">
+      
+    </p>
+  </section>
+</main>
+
+<footer class="site-footer wrap">
+  <p class="footer-meta">
+    Source on <a id="repo-link" href="#">GitHub repo</a>. Built with plain HTML/CSS/JS, hosted on GitHub Pages. 
+  </p>
+</footer>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/marked/12.0.2/marked.min.js"></script>
-<script src="js/blog-config.js"></script>
-<script src="js/blog.js"></script>
-<script src="js/main.js"></script>
+<script src="data.js"></script>
+<script src="script.js"></script>
 </body>
 </html>
