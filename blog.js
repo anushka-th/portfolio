@@ -146,6 +146,36 @@
     });
   }
 
+  // Renders one small rectangle per published post, cycling through 3 colors.
+  function renderBlocks(el, count) {
+    if (!count) {
+      el.innerHTML = '<p class="post-error">No posts yet — add a .md file to /' + cfg.postsPath + '.</p>';
+      return;
+    }
+    var colorClasses = ['c1', 'c2', 'c3'];
+    var html = '';
+    for (var i = 0; i < count; i++) {
+      html += '<span class="blog-block ' + colorClasses[i % colorClasses.length] +
+        '" title="Post ' + (i + 1) + ' of ' + count + '"></span>';
+    }
+    el.innerHTML = html;
+  }
+
+  function initBlogCount() {
+    var el = document.getElementById('blog-count-blocks');
+    if (!el) return;
+
+    var label = document.getElementById('blog-count-label');
+
+    fetchAllPosts().then(function (posts) {
+      renderBlocks(el, posts.length);
+      if (label) label.textContent = posts.length + (posts.length === 1 ? ' post published so far' : ' posts published so far');
+    }).catch(function (err) {
+      el.innerHTML = '<p class="post-error">Couldn\'t load post count: ' + err.message + '</p>';
+      if (label) label.textContent = 'count unavailable';
+    });
+  }
+
   function initSinglePost() {
     var el = document.getElementById('post-article');
     if (!el) return;
@@ -166,5 +196,6 @@
   document.addEventListener('DOMContentLoaded', function () {
     initGrids();
     initSinglePost();
+    initBlogCount();
   });
 })();

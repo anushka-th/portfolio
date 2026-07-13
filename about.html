@@ -1,33 +1,35 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>About — The Neurotic Nerve</title>
 <meta name="description" content="Who writes The Neurotic Nerve, and why.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="css/style.css">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 
 <canvas id="neuron-field" aria-hidden="true"></canvas>
 
-<div class="page-shell">
+<div class="topbar">
+  <div class="wrap">
+    <a class="brand" href="index.html"><span class="dot"></span>kernel journal</a>
+    <nav class="topnav">
+      <a href="about.html" aria-current="page">About Me</a>
+      <a href="blog/index.html">Read</a>
+    </nav>
+  </div>
+</div>
 
-  <nav class="site-nav" aria-label="Primary">
-    <a class="brand" href="index.html"><span class="brand-node" aria-hidden="true"></span>The Neurotic Nerve</a>
-    <ul class="nav-links">
-      <li><a href="about.html" aria-current="page">About me</a></li>
-      <li><a href="blog/index.html">Read</a></li>
-    </ul>
-  </nav>
-
-  <header class="hero hero--compact">
-    <p class="hero-eyebrow"><span class="pulse-dot" aria-hidden="true"></span>the person behind the nerve</p>
-    <h1 class="hero-title hero-title--small">About</h1>
-    <p class="hero-tagline">
-      I read too many papers, ask my doctor friends too many questions, and write down whatever
+<main>
+  <section class="hero hero--compact wrap">
+    <p class="hero-eyebrow"><span class="ink">●</span>the person behind the nerve</p>
+    <h1 class="title hero-title--small">About</h1>
+    <p class="tagline">
+      I am just curious, and write down whatever
       makes me go "wait, that's actually how that works?" This is that notebook, made public.
       No credentials to hide behind — just citations, and the occasional correction when I get it wrong.
     </p>
@@ -35,14 +37,13 @@
       <a class="btn primary" href="blog/index.html">Read the blog →</a>
       <a class="btn" href="mailto:hello@example.com">Say hello</a>
     </div>
-  </header>
+  </section>
+</main>
 
-  <footer class="site-footer">
-    <p>Built with dendrites and dark mode · <a href="about.html">say hello</a> · © 2026 The Neurotic Nerve</p>
-  </footer>
+<footer class="site-footer wrap">
+  <p class="footer-meta">Built with dendrites and dark mode · <a href="mailto:hello@example.com">say hello</a> · © 2026 The Neurotic Nerve</p>
+</footer>
 
-</div>
-
-<script src="js/main.js"></script>
+<script src="main.js"></script>
 </body>
 </html>

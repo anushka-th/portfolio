@@ -1,43 +1,44 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title id="post-title-tag">Loading… — The Neurotic Nerve</title>
 <meta name="description" id="post-desc-tag" content="A post from The Neurotic Nerve.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="../css/style.css">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
 </head>
 <body>
 
 <canvas id="neuron-field" aria-hidden="true"></canvas>
 
-<div class="page-shell">
+<div class="topbar">
+  <div class="wrap">
+    <a class="brand" href="../index.html"><span class="dot"></span>kernel journal</a>
+    <nav class="topnav">
+      <a href="../about.html">About Me</a>
+      <a href="index.html" aria-current="page">Read</a>
+    </nav>
+  </div>
+</div>
 
-  <nav class="site-nav" aria-label="Primary">
-    <a class="brand" href="../index.html"><span class="brand-node" aria-hidden="true"></span>The Neurotic Nerve</a>
-    <ul class="nav-links">
-      <li><a href="../about.html">About me</a></li>
-      <li><a href="index.html">Read</a></li>
-    </ul>
-  </nav>
-
-  <article class="post-article" id="post-article">
+<main class="wrap">
+  <article class="post-article section" id="post-article">
     <p class="post-loading">Loading post…</p>
   </article>
 
   <p class="post-back"><a href="index.html">← back to all posts</a></p>
+</main>
 
-  <footer class="site-footer">
-    <p>Built with dendrites and dark mode · <a href="../about.html">say hello</a> · © 2026 The Neurotic Nerve</p>
-  </footer>
-
-</div>
+<footer class="site-footer wrap">
+  <p class="footer-meta">Built with dendrites and dark mode · <a href="../about.html">say hello</a> · © 2026 The Neurotic Nerve</p>
+</footer>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/marked/12.0.2/marked.min.js"></script>
-<script src="../js/blog-config.js"></script>
-<script src="../js/blog.js"></script>
-<script src="../js/main.js"></script>
+<script src="../blog-config.js"></script>
+<script src="../blog.js"></script>
+<script src="../main.js"></script>
 </body>
 </html>

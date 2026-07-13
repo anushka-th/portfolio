@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Neurotic Nerve</title>
-<meta name="description" content="A log of learning more about niche topics by making simpler observations. NumPy -> PyTorch -> CUDA -> Triton -> JAX/Pallas, through image and audio case studies.">
+<meta name="description" content="A log of learning more about niche topics by making simpler observations.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700;800&display=swap" rel="stylesheet">
@@ -12,13 +12,14 @@
 </head>
 <body>
 
+<canvas id="neuron-field" aria-hidden="true"></canvas>
+
 <div class="topbar">
   <div class="wrap">
     <a class="brand" href="#top"><span class="dot"></span>kernel journal</a>
     <nav class="topnav">
-      <a href="#map">About Me</a>
-      <a href="#reading">Read</a>
-      <!-- <a href="#about">About</a> -->
+      <a href="about.html">About Me</a>
+      <a href="blog/index.html">Read</a>
     </nav>
   </div>
 </div>
@@ -31,53 +32,40 @@
     </p>
   </section>
 
-  <section class="section wrap" id="map">
+  <section class="section wrap" id="progress">
     <div class="section-head">
       <span class="section-index">§01</span>
-      <h2 class="section-title" style="margin-right:auto">The map</h2>
+      <h2 class="section-title">Progress so far</h2>
     </div>
     <p class="section-note">
-      <button class="link-btn" id="v2-note-toggle" type="button">Know what's coming next -></button>
+      Every block below is one published post — <span id="blog-count-label">loading…</span>.
     </p>
-
-    <div class="map-scroller">
-      <svg class="map-svg" id="map-svg" viewBox="0 0 1000 380" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Map of the 16-week roadmap, laid out as a trail through four regions"></svg>
-    </div>
-
-    <div class="panel" id="panel">
-      <div class="panel-empty">Click a marker on the map to open its clue here.</div>
+    <div class="blocks-row" id="blog-count-blocks" aria-label="Number of blog posts published, shown as stacked blocks">
+      <p class="post-loading">Loading…</p>
     </div>
   </section>
 
   <section class="section wrap" id="reading">
     <div class="section-head">
       <span class="section-index">§02</span>
-      <h2 class="section-title">Note</h2>
+      <h2 class="section-title">Recent notes</h2>
     </div>
-    <div class="callout" style="margin-bottom:0;">
-      <p><strong>something</p>
+    <div class="post-grid" id="recent-posts-grid" data-post-grid>
+      <p class="post-loading">Loading posts…</p>
     </div>
-  </section>
-
-  <section class="section wrap" id="about">
-    <div class="section-head">
-      <span class="section-index">§03</span>
-      <h2 class="section-title">Why this exists</h2>
-    </div>
-    <p class="section-note" style="max-width:680px;">
-      
-    </p>
+    <p class="section-note"><a href="blog/index.html">Read all posts →</a></p>
   </section>
 </main>
 
 <footer class="site-footer wrap">
   <p class="footer-meta">
-    Source on <a id="repo-link" href="#">GitHub repo</a>. Built with plain HTML/CSS/JS, hosted on GitHub Pages. 
+    Source on <a id="repo-link" href="https://github.com/anushka-th/portfolio">GitHub repo</a>. Built with plain HTML/CSS/JS, hosted on GitHub Pages.
   </p>
 </footer>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/marked/12.0.2/marked.min.js"></script>
-<script src="data.js"></script>
-<script src="script.js"></script>
+<script src="blog-config.js"></script>
+<script src="blog.js"></script>
+<script src="main.js"></script>
 </body>
 </html>
